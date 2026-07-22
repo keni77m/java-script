@@ -3,6 +3,7 @@
 [mypaintapp](https://kenipaintapp.oneapp.dev/)
 [myspyapp](https://kenispyapp.oneapp.dev/)
 [myfortuneapp](https://kenifortuneapp.oneapp.dev/)
+[myweatherapp](https://kenifortuneapp.oneapp.dev/)
 <table style="width: 100%;">
   <tr>
     <td align="center">
@@ -18,6 +19,14 @@
       <sub><b>Spy app made using Javascript</b></sub>
     </td>
     <td align="center">
+      <img src="fortune.img.png" width="300px;" alt="Description 2"/><br />
+      <sub><b>Fortune teller app made using Javascript</b></sub>
+    </td>
+        <td align="center">
+      <img src="fortune.img.png" width="300px;" alt="Description 2"/><br />
+      <sub><b>Fortune teller app made using Javascript</b></sub>
+    </td>
+        <td align="center">
       <img src="fortune.img.png" width="300px;" alt="Description 2"/><br />
       <sub><b>Fortune teller app made using Javascript</b></sub>
     </td>
