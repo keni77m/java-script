@@ -7,7 +7,7 @@
 <br>
 [myfortuneapp](https://kenifortuneapp.oneapp.dev/)
 <br>
-[myweatherapp](https://kenifortuneapp.oneapp.dev/)
+[myweatherapp](https://keniweatherapp-production.up.railway.app/)
 <table style="width: 100%;">
   <tr>
     <td align="center">
