@@ -1,8 +1,12 @@
 ## visit my apps made using java script
 [mytaskapp](https://kenijs.oneapp.dev)
+<br>
 [mypaintapp](https://kenipaintapp.oneapp.dev/)
+<br>
 [myspyapp](https://kenispyapp.oneapp.dev/)
+<br>
 [myfortuneapp](https://kenifortuneapp.oneapp.dev/)
+<br>
 [myweatherapp](https://kenifortuneapp.oneapp.dev/)
 <table style="width: 100%;">
   <tr>
@@ -19,16 +23,16 @@
       <sub><b>Spy app made using Javascript</b></sub>
     </td>
     <td align="center">
-      <img src="fortune.img.png" width="300px;" alt="Description 2"/><br />
-      <sub><b>Fortune teller app made using Javascript</b></sub>
+      <img src="weather 3.png" width="300px;" alt="Description 2"/><br />
+      <sub><b>weather app made using Javascript</b></sub>
     </td>
         <td align="center">
-      <img src="fortune.img.png" width="300px;" alt="Description 2"/><br />
-      <sub><b>Fortune teller app made using Javascript</b></sub>
+      <img src="weather 1.png" width="300px;" alt="Description 2"/><br />
+      <sub><b>weather app made using Javascript</b></sub>
     </td>
         <td align="center">
-      <img src="fortune.img.png" width="300px;" alt="Description 2"/><br />
-      <sub><b>Fortune teller app made using Javascript</b></sub>
+      <img src="weather 2.png" width="300px;" alt="Description 2"/><br />
+      <sub><b>weather app made using Javascript</b></sub>
     </td>
   </tr>
 </table>
